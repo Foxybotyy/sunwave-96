@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sunwave ’96 · Indoor Water Park</title>
+<meta name="theme-color" content="#072c32">
+<meta name="description" content="An empty 1990s indoor water park you can explore in your browser. Dive under the glass roof, ride three slides and time a lap at Sunwave ’96.">
+<link rel="canonical" href="https://foxybotyy.github.io/sunwave-96/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sunwave ’96">
+<meta property="og:description" content="The park is empty. The slides are still running. Step inside a 1990s water park and go for a swim.">
+<meta property="og:url" content="https://foxybotyy.github.io/sunwave-96/">
+<meta property="og:image" content="https://foxybotyy.github.io/sunwave-96/sunwave.jpg">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="734">
+<meta property="og:image:alt" content="Three slides beside the sunlit lap lanes and Laguna pool bar in Sunwave ’96.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sunwave ’96 · Play in your browser">
+<meta name="twitter:description" content="Swim through a 1990s water park after closing. Three slides, four lap lanes and an entire pool hall to explore.">
+<meta name="twitter:image" content="https://foxybotyy.github.io/sunwave-96/sunwave.jpg">
+<link rel="icon" href="./sun.svg" type="image/svg+xml">
+<link rel="preload" href="./arrival-78f8e72e8a02.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="./park-9252bf42b5fc.css">
+<link rel="modulepreload" href="./sunwave-L64CQUA5.js">
+<link rel="preload" href="./assets/daylight-BURY4FVP.hdr" as="fetch" crossorigin>
+<link rel="preload" href="./assets/pebbles-HBHDQHAU.bin" as="fetch" crossorigin>
+<link rel="preload" href="./assets/radiance-LY7N7NPW.bin" as="fetch" crossorigin>
+<link rel="preload" href="./assets/aperture-CGGEVCOU.bin" as="fetch" crossorigin>
+<style>#boot{--view:url("./arrival-78f8e72e8a02.webp")}</style>
+</head>
+<body data-player class="play">
+<main id="stage"><canvas id="view" aria-label="Sunwave ’96 indoor water park"></canvas>
+<div id="hint"></div>
+<div id="game"><button id="action">Interact</button><button id="swim">Swim</button><button id="guide">Map</button><button id="sound" aria-pressed="true">Sound on</button><select id="travel" aria-label="Travel"></select><button id="hideUi">Hide</button></div>
+<div id="move"><button data-key="KeyA">←</button><button data-key="KeyW">↑</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button><button data-key="Space">Rise</button></div></main>
+<div id="boot" role="status"><div class="arrival">
+<svg viewBox="0 0 64 41" width="62" height="40" aria-hidden="true"><path fill="#ffc768" d="M9 24a23 23 0 0 1 46 0Z"/><path fill="none" stroke="#6de8d3" stroke-width="3" stroke-linecap="round" d="M2 30q7-6 15-1t15 0t15 0t15 0M2 37q7-6 15-1t15 0t15 0t15 0"/></svg>
+<b>Sunwave ’96</b><span>Indoor water park</span>
+<div class="run"><i></i></div><small id="phase">Opening the pool</small></div></div>
+<noscript>Enable JavaScript and WebGL 2 to swim at Sunwave.</noscript>
+<script>
+window.parkError=function(){
+ const boot=document.getElementById('boot')
+ if(!boot||boot.querySelector('button'))return
+ const phase=document.getElementById('phase')
+ if(phase)phase.textContent='Part of the park failed to load. Check your connection and try again.'
+ const retry=document.createElement('button')
+ retry.textContent='Try again'
+ retry.onclick=()=>location.reload()
+ ;(boot.querySelector('.arrival')||boot).append(retry)
+}
+if(typeof WebGL2RenderingContext==='undefined'||typeof DecompressionStream==='undefined'){
+ document.getElementById('boot').textContent='Sunwave requires a modern browser with WebGL 2 and graphics acceleration enabled.'
+}else{
+ import('./sunwave-L64CQUA5.js').catch(window.parkError)
+}
+</script>
+<link rel="preload" href="./assets/palm_bark-Diffuse-XYM2PSID.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/palm_bark-arm-IUHCXOTQ.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/palm_bark-nor_gl-N2HCPOR6.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/fern_02-Diffuse-F7QLPOSZ.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/fern_02-Alpha-MY2TQYAH.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/fern_02-nor_gl-FE3AZICW.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/fern_02-arm-2Y76ZKPI.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/periwinkle_plant-Diffuse-RGVGJOBX.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/periwinkle_plant-opacity-BXJF3NCU.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rock_moss_set_01-Diffuse-GHUIHS5J.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rock_moss_set_01-nor_gl-2FIOUH5O.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rock_moss_set_01-arm-FMPA4XIU.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/brown_leather-nor_gl-LJU2OLEG.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/brown_leather-arm-XNN3L7PH.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rough_plaster_broken-Diffuse.jpg-5XNFSLZ6.webp" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rough_plaster_broken-nor_gl.jpg-JDET6I2P.webp" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rough_plaster_broken-arm.jpg-NXKPOADB.webp" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/chipped_concrete-Diffuse-QXA7OP6O.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/worn_plaster_wall-Diffuse-XPBFKRCT.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/worn_plaster_wall-nor_gl-MTUQNNPH.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/fine_grained_wood-nor_gl-74NON2W6.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/chipped_concrete-nor_gl-GPMR3RZS.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/fine_grained_wood-Diffuse-Z5MVR2VM.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/marble_01-Diffuse-C57QD3IJ.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./assets/rough_linen-Diffuse-TZOK3UXR.jpg" as="image" crossorigin fetchpriority="low">
+</body></html>

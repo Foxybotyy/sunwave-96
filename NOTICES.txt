@@ -1,0 +1,42 @@
+Sunwave '96  |  Browser player 8.5.1
+
+The geometry, signage, interactions and rendering effects were built for Sunwave.
+The embedded preview and social image are captures from the game.
+
+Materials and lighting
+Poly Haven CC0 scans and sky, https://polyhaven.com/
+Kloofendal 48d Partly Cloudy Pure Sky by Greg Zaal and Jarod Guest
+Worn Plaster Wall, Chipped Concrete, Palm Bark, Fern 02, Periwinkle Plant,
+Rock Moss Set 01, Fine Grained Wood, Marble 01, Rough Linen, Brown Leather,
+and Rough Plaster Broken. Maps and meshes have been resized or packed for the web.
+The CC0 dedication applies to those source assets.
+
+Audio
+Sound effects generated with ElevenLabs Sound Effects v3 via fal.
+Edited, layered and spatialized for playback in the browser.
+The game does not contact a generation service.
+
+Three.js and included add-ons
+https://threejs.org/
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
